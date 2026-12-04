@@ -1,4 +1,4 @@
 window.NICK_CONFIG = {
-  url: 'COLE_AQUI_SUA_PROJECT_URL',
-  key: 'COLE_AQUI_SUA_PUBLISHABLE_KEY'
+  url: "https://ipefqbxeoyzehsoqtqqf.supabase.co/",
+  key: "sb_publishable_r9n4SQ4Ati0X7DfMOc55kQ_j-SXfNYj"
 };

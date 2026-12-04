@@ -1,0 +1,4 @@
+window.NICK_CONFIG = {
+  url: 'COLE_AQUI_SUA_PROJECT_URL',
+  key: 'COLE_AQUI_SUA_PUBLISHABLE_KEY'
+};

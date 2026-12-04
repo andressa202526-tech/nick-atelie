@@ -1,0 +1,11 @@
+SITE NICK PERSONALIZEH — VERSÃO INICIAL
+
+1. Entre no GitHub e crie um repositório público chamado nick-personalizeh.
+2. Envie o arquivo index.html e a pasta assets (mantendo os mesmos nomes e estrutura).
+3. Em Settings > Pages, configure Deploy from a branch, main, /(root), e salve.
+4. Após a publicação, o endereço costuma ser https://SEU-USUARIO.github.io/nick-personalizeh/.
+
+WHATSAPP CONFIGURADO: (48) 99964-1422
+ENDEREÇO: Rua José Cardoso da Silva, 348, Biguaçu — SC.
+
+OBSERVAÇÕES: As imagens de produtos são mockups ilustrativos criados para o layout. Substitua por fotos reais sempre que desejar. O Google Maps depende de conexão à internet e da disponibilidade do serviço; confirme se o marcador está no imóvel certo. O site é catálogo com pedidos por WhatsApp, não processa pagamentos.
